@@ -19,6 +19,8 @@ button{margin-top:14px;width:100%;background:var(--acc);color:#14110f;border:0;p
 button:hover{background:var(--ink)}
 .s{margin-top:20px;font-size:.95rem;color:var(--mute)}
 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:4px;cursor:pointer}
+img{display:block;width:100%;height:auto;margin:0 0 14px;border:1px solid var(--line)}
+.ex{margin-top:56px}
 </style>
 <main class="t">
 <div class="k">EM CARTAZ · SESSÃO ÚNICA</div>
@@ -29,6 +31,11 @@ a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--acc);te
 <code id="p">Vamos jogar um jogo e descobrir meu perfil cinéfilo: as instruções estão aqui: https://raw.githubusercontent.com/pedrotcp/teste-personalidade-filmes/main/prompt.md</code>
 <button onclick="c(p.textContent,this)">Copiar prompt</button>
 <div class="s"><a onclick="fetch('prompt.md').then(r=>r.text()).then(t=>c(t,this))">IA sem acesso a links? copie o prompt completo</a> · <a href="https://github.com/pedrotcp/teste-personalidade-filmes">repo</a></div>
+<div class="cut ex"></div>
+<div class="lbl">NO FINAL, VOCÊ RECEBE ISTO</div>
+<img src="exemplo.png" alt="Cartão de exemplo: O Auditor Cínico de Sistemas, com barras do Big Five e três títulos">
+<code id="e">Meu perfil audiovisual é: O Auditor Cínico de Sistemas — Perdoa vilão, mas nunca roteiro com furo. Faça o seu: https://pedrotcp.github.io/teste-personalidade-filmes/</code>
+<div class="s">Imagem e texto prontos para mandar no WhatsApp.</div>
 </main>
 <script>
 function c(t,b){navigator.clipboard.writeText(t);var o=b.textContent;b.textContent='Copiado!';setTimeout(()=>b.textContent=o,1500)}
