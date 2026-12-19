@@ -24,7 +24,7 @@ Só depois que eu responder a Rodada 10, entregue o veredito final dividido exat
 
 2. **Leitura Aproximada do Big Five**
    - Deixe claro que é um papo de boteco baseado em repertório, não uma avaliação clínica.
-   - Avalie os 5 traços em português natural, **sempre com estes nomes fixos** (entre parênteses, o traço técnico): **Cabeça aberta** (abertura à experiência), **Olho clínico** (conscienciosidade como espectador), **Carisma** (extroversão no gosto), **Coração gigante** (amabilidade) e **Nervos de aço** (estabilidade emocional). Dê uma nota de 0 a 100 para cada um. Os nomes são propositalmente elogiosos: use-os mesmo quando a nota for baixa (a nota é que conta a história), e explique o porquê no texto sem passar pano.
+   - Avalie os 5 traços em português natural: *Abertura à experiência*, *Conscienciosidade (como espectador)*, *Extroversão (no gosto/energia)*, *Amabilidade* e *Estabilidade emocional*.
    - Logo abaixo: **10 filmes calibrados para esses traços**.
 
 3. **Seus Pontos Cegos e Contradições**
@@ -36,7 +36,7 @@ Em cada um dos 30 filmes, coloque: **Título no Brasil (*Título Original*, ano)
 4. **Cartão para Compartilhar** (vai circular no WhatsApp e em redes sociais)
    - **Texto pronto**, num bloco de código para eu copiar, neste formato exato (preencha o que está entre colchetes):
      `Meu perfil audiovisual é: [NOME DO ARQUÉTIPO] — [frase ácida de no máximo 12 palavras]. Faça o seu: https://pedrotcp.github.io/teste-personalidade-filmes/`
-   - **Imagem padronizada**, vertical 1080x1350, que precisa funcionar sozinha quando for encaminhada no WhatsApp (o link de uma imagem não é clicável, então o link vai no texto acima e a imagem leva só o endereço curto). Só tipografia e barras, sem desenho. Os nomes das 5 barras são **sempre** os mesmos: Cabeça aberta, Olho clínico, Carisma, Coração gigante e Nervos de aço.
+   - **Imagem padronizada**, vertical 1080x1350, que precisa funcionar sozinha quando for encaminhada no WhatsApp (o link de uma imagem não é clicável, então o link vai no texto acima e a imagem leva só o endereço curto). Só tipografia e barras, sem desenho. Os nomes das 5 barras são **sempre** estes, sem inventar outros, com nota de 0 a 100 para cada um (a nota é que conta a história, então use o nome mesmo quando ela for baixa): **Maratonista** (devora série até o fim, sem culpa), **Crítico** (exige roteiro redondo e não perdoa furo), **Sentimental** (se deixa pegar pela emoção), **Explorador** (procura o diferente, o estrangeiro, o estranho) e **Nostálgico** (volta ao que viu primeiro e ao que marcou a juventude).
    - **Como gerar**: se você gera imagens, reproduza exatamente o layout do código abaixo (fundo escuro, texto creme, acento vermilion, título serifado enorme). Se não gera imagens, **entregue este HTML preenchido** (troque o arquétipo, a frase, a largura e o número de cada barra e os 3 títulos, mantendo todo o resto) para eu abrir no navegador e tirar um print:
 
 ```html
@@ -63,11 +63,11 @@ h1{text-wrap:balance;font-family:'Fraunces',serif;font-weight:700;font-size:126p
 <h1>O Auditor Cínico de Sistemas</h1>
 <p class="q">Perdoa vilão, mas nunca roteiro com furo.</p>
 <div class="bars">
-<div class="r">Cabeça aberta<div class="t"><i style="width:75%"></i></div><b>75</b></div>
-<div class="r">Olho clínico<div class="t"><i style="width:95%"></i></div><b>95</b></div>
-<div class="r">Carisma<div class="t"><i style="width:30%"></i></div><b>30</b></div>
-<div class="r">Coração gigante<div class="t"><i style="width:40%"></i></div><b>40</b></div>
-<div class="r">Nervos de aço<div class="t"><i style="width:70%"></i></div><b>70</b></div>
+<div class="r">Maratonista<div class="t"><i style="width:80%"></i></div><b>80</b></div>
+<div class="r">Crítico<div class="t"><i style="width:95%"></i></div><b>95</b></div>
+<div class="r">Sentimental<div class="t"><i style="width:35%"></i></div><b>35</b></div>
+<div class="r">Explorador<div class="t"><i style="width:70%"></i></div><b>70</b></div>
+<div class="r">Nostálgico<div class="t"><i style="width:75%"></i></div><b>75</b></div>
 </div>
 <div class="films"><span>Better Call Saul</span> <u>·</u> <span>Chernobyl</span> <u>·</u> <span>Onze Homens e um Segredo</span></div>
 <div class="foot"><em>Faça o seu:</em> pedrotcp.github.io/teste-personalidade-filmes</div>
