@@ -24,7 +24,7 @@ Só depois que eu responder a Rodada 10, entregue o veredito final dividido exat
 
 2. **Leitura Aproximada do Big Five**
    - Deixe claro que é um papo de boteco baseado em repertório, não uma avaliação clínica.
-   - Avalie os 5 traços em português natural: *Abertura à experiência*, *Conscienciosidade (como espectador)*, *Extroversão (no gosto/energia)*, *Amabilidade* e *Estabilidade emocional*.
+   - Avalie os 5 traços em português natural, **sempre com estes nomes fixos** (entre parênteses, o traço técnico): **Curiosidade** (abertura à experiência), **Senso crítico** (conscienciosidade como espectador), **Energia** (extroversão no gosto), **Coração mole** (amabilidade) e **Sangue frio** (estabilidade emocional). Dê uma nota de 0 a 100 para cada um.
    - Logo abaixo: **10 filmes calibrados para esses traços**.
 
 3. **Seus Pontos Cegos e Contradições**
@@ -36,33 +36,40 @@ Em cada um dos 30 filmes, coloque: **Título no Brasil (*Título Original*, ano)
 4. **Cartão para Compartilhar** (vai circular no WhatsApp e em redes sociais)
    - **Texto pronto**, num bloco de código para eu copiar, neste formato exato (preencha o que está entre colchetes):
      `Meu perfil audiovisual é: [NOME DO ARQUÉTIPO] — [frase ácida de no máximo 12 palavras]. Faça o seu: https://pedrotcp.github.io/teste-personalidade-filmes/`
-   - **Imagem padronizada**, vertical 1080x1350, que precisa funcionar sozinha quando for encaminhada no WhatsApp (o link de uma imagem não é clicável, então o link vai no texto acima e a imagem leva só o endereço curto). Fontes grandes e alto contraste.
-   - **Figura do arquétipo**: um boneco de palito simples (cabeça em círculo, corpo, braços e pernas em linhas) numa pose que lembre o arquétipo, segurando ou ao lado de **um único objeto simbólico** feito só de círculos, retângulos e linhas (ex.: lupa, balde de pipoca, controle remoto, máscara, relógio). Nada de detalhe, no máximo 8 formas.
-   - **Como gerar**: se você gera imagens, gere seguindo exatamente este layout: fundo escuro `#0e0e12`; topo "MEU PERFIL AUDIOVISUAL" em amarelo `#ffcc33`; figura no alto, centralizada; nome do arquétipo enorme em branco; frase ácida em cinza; 5 barras do Big Five (0–100) com rótulos curtos; uma linha com 3 títulos que definem meu gosto; rodapé `pedrotcp.github.io/teste-personalidade-filmes`. Se não gera imagens, **entregue este SVG preenchido** (troque os textos, os valores das barras e a figura do arquétipo, mantendo o resto) para eu salvar como imagem:
+   - **Imagem padronizada**, vertical 1080x1350, que precisa funcionar sozinha quando for encaminhada no WhatsApp (o link de uma imagem não é clicável, então o link vai no texto acima e a imagem leva só o endereço curto). Só tipografia e barras, sem desenho. Os nomes das 5 barras são **sempre** os mesmos: Curiosidade, Senso crítico, Energia, Coração mole e Sangue frio.
+   - **Como gerar**: se você gera imagens, reproduza exatamente o layout do código abaixo (fundo escuro, texto creme, acento vermilion, título serifado enorme). Se não gera imagens, **entregue este HTML preenchido** (troque o arquétipo, a frase, a largura e o número de cada barra e os 3 títulos, mantendo todo o resto) para eu abrir no navegador e tirar um print:
 
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" font-family="Arial,sans-serif" text-anchor="middle">
-<rect width="1080" height="1350" fill="#0e0e12"/>
-<text x="540" y="100" font-size="42" fill="#ffcc33" letter-spacing="6">MEU PERFIL AUDIOVISUAL</text>
-<!-- FIGURA: boneco de palito + 1 objeto, dentro deste grupo -->
-<g transform="translate(540 330)" stroke="#ffcc33" stroke-width="10" fill="none" stroke-linecap="round">
-<circle cx="0" cy="-60" r="40"/><line x1="0" y1="-20" x2="0" y2="100"/>
-<line x1="0" y1="10" x2="-70" y2="60"/><line x1="0" y1="10" x2="70" y2="60"/>
-<line x1="0" y1="100" x2="-50" y2="190"/><line x1="0" y1="100" x2="50" y2="190"/>
-<!-- objeto simbólico aqui, ex.: <circle cx="110" cy="40" r="30"/><line x1="130" y1="62" x2="165" y2="100"/> -->
-</g>
-<text x="540" y="640" font-size="76" font-weight="700" fill="#fff">NOME DO ARQUÉTIPO</text>
-<text x="540" y="710" font-size="34" fill="#bbb">Frase ácida de até 12 palavras</text>
-<g font-size="30" fill="#eee" text-anchor="start">
-<text x="100" y="800">Abertura</text><rect x="480" y="776" width="500" height="26" fill="#2a2a35"/><rect x="480" y="776" width="400" height="26" fill="#ffcc33"/>
-<text x="100" y="870">Conscienciosidade</text><rect x="480" y="846" width="500" height="26" fill="#2a2a35"/><rect x="480" y="846" width="300" height="26" fill="#ffcc33"/>
-<text x="100" y="940">Extroversão</text><rect x="480" y="916" width="500" height="26" fill="#2a2a35"/><rect x="480" y="916" width="250" height="26" fill="#ffcc33"/>
-<text x="100" y="1010">Amabilidade</text><rect x="480" y="986" width="500" height="26" fill="#2a2a35"/><rect x="480" y="986" width="350" height="26" fill="#ffcc33"/>
-<text x="100" y="1080">Estabilidade</text><rect x="480" y="1056" width="500" height="26" fill="#2a2a35"/><rect x="480" y="1056" width="200" height="26" fill="#ffcc33"/>
-</g>
-<text x="540" y="1190" font-size="30" fill="#fff">Título A · Título B · Título C</text>
-<text x="540" y="1290" font-size="28" fill="#888">pedrotcp.github.io/teste-personalidade-filmes</text>
-</svg>
+```html
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,400&family=Manrope:wght@500;700;800&display=swap');
+:root{--bg:#14110f;--ink:#f4ecdc;--mute:#a79d8c;--acc:#ff5b36;--track:#2c2722}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;background:var(--bg);color:var(--ink);font-family:'Manrope',sans-serif;padding:96px 88px 80px;display:flex;flex-direction:column;overflow:hidden;position:relative}
+body:before{content:"";position:absolute;left:0;top:0;width:16px;height:100%;background:var(--acc)}
+.top{font-weight:800;font-size:30px;letter-spacing:.2em;color:var(--acc)}
+h1{text-wrap:balance;font-family:'Fraunces',serif;font-weight:700;font-size:126px;line-height:1;letter-spacing:-.012em;word-spacing:.08em;margin-top:64px;font-variation-settings:'opsz' 144}
+.q{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:48px;line-height:1.22;text-wrap:balance;color:var(--ink);opacity:.92;margin-top:48px;max-width:904px}
+.bars{margin-top:auto;border-top:2px solid #3a342d;padding-top:48px;display:grid;gap:30px}
+.r{display:grid;grid-template-columns:290px 1fr 70px;align-items:center;gap:0 20px;font-weight:700;font-size:31px}
+.t{height:20px;background:var(--track);border-radius:10px;overflow:hidden}.t i{display:block;height:100%;background:var(--ink);border-radius:10px}
+.r b{text-align:right;font-weight:800;color:var(--acc)}
+.films{margin-top:56px;padding-top:44px;border-top:2px solid #3a342d;font-size:31px;font-weight:500;line-height:1.4;color:var(--mute)}
+.films span{color:var(--ink);font-weight:700}
+.films u{color:var(--acc);text-decoration:none;font-weight:800}
+.foot{margin-top:40px;font-size:29px;font-weight:700;color:var(--mute)}.foot em{font-style:normal;color:var(--acc)}
+</style></head><body>
+<div class="top">MEU PERFIL AUDIOVISUAL</div>
+<h1>O Auditor Cínico de Sistemas</h1>
+<p class="q">Perdoa vilão, mas nunca roteiro com furo.</p>
+<div class="bars">
+<div class="r">Curiosidade<div class="t"><i style="width:75%"></i></div><b>75</b></div>
+<div class="r">Senso crítico<div class="t"><i style="width:95%"></i></div><b>95</b></div>
+<div class="r">Energia<div class="t"><i style="width:30%"></i></div><b>30</b></div>
+<div class="r">Coração mole<div class="t"><i style="width:40%"></i></div><b>40</b></div>
+<div class="r">Sangue frio<div class="t"><i style="width:70%"></i></div><b>70</b></div>
+</div>
+<div class="films"><span>Better Call Saul</span> <u>·</u> <span>Chernobyl</span> <u>·</u> <span>Onze Homens e um Segredo</span></div>
+<div class="foot"><em>Faça o seu:</em> pedrotcp.github.io/teste-personalidade-filmes</div>
+</body></html>
 ```
-
-   (Barras: largura máxima 500, largura = nota × 5.)
