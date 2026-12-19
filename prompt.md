@@ -35,9 +35,9 @@ Em cada um dos 30 filmes, coloque: **Título no Brasil (*Título Original*, ano)
 
 4. **Cartão para Compartilhar** (vai circular no WhatsApp e em redes sociais)
    - **Texto pronto**, num bloco de código para eu copiar, neste formato exato (preencha o que está entre colchetes):
-     `Meu perfil audiovisual é: [NOME DO ARQUÉTIPO] — [frase ácida de no máximo 12 palavras]. Faça o seu: https://pedrotcp.github.io/teste-personalidade-filmes/`
+     `Meu perfil audiovisual é: [NOME DO ARQUÉTIPO] — [frase em 1ª pessoa, simples e clickbait, de 15 a 20 palavras, que explique o arquétipo]. Faça o seu: https://pedrotcp.github.io/teste-personalidade-filmes/`
    - **Imagem padronizada**, vertical 1080x1350, que precisa funcionar sozinha quando for encaminhada no WhatsApp (o link de uma imagem não é clicável, então o link vai no texto acima e a imagem leva só o endereço curto). Só tipografia e barras, sem desenho. Os nomes das 5 barras são **sempre** estes, sem inventar outros, com nota de 0 a 100 para cada um (a nota é que conta a história, então use o nome mesmo quando ela for baixa): **Maratonista** (devora série até o fim, sem culpa), **Crítico** (exige roteiro redondo e não perdoa furo), **Sentimental** (se deixa pegar pela emoção), **Explorador** (procura o diferente, o estrangeiro, o estranho) e **Nostálgico** (volta ao que viu primeiro e ao que marcou a juventude).
-   - **Como gerar**: se você gera imagens, reproduza exatamente o layout do código abaixo (fundo preto quente, texto branco-osso, um único acento âmbar, título em maiúsculas condensadas enorme, barras finas). Se não gera imagens, **entregue este HTML preenchido** (troque o arquétipo, a frase, a largura e o número de cada barra, qual barra fica em âmbar (a maior nota) e os 3 títulos, mantendo todo o resto) para eu abrir no navegador e tirar um print:
+   - **Como gerar**: se você gera imagens, reproduza exatamente o layout do código abaixo (fundo preto quente, texto branco-osso, um único acento âmbar, título em maiúsculas condensadas enorme, barras finas). Se não gera imagens, **entregue este HTML preenchido** (troque o arquétipo, a frase, a largura e o número de cada barra, qual barra fica em âmbar (a maior nota) e as 5 obras-primas (as 5 obras que mais definem o gosto, sob o rótulo "Minhas obras-primas"), mantendo todo o resto) para eu abrir no navegador e tirar um print:
 
 ```html
 <!DOCTYPE html>
@@ -66,9 +66,9 @@ Em cada um dos 30 filmes, coloque: **Título no Brasil (*Título Original*, ano)
 html, body { overflow-x: clip; }
 body { margin: 0; width: 1080px; height: 1350px; overflow: hidden; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-weight: 400; font-synthesis: none; -webkit-font-smoothing: antialiased; padding: 56px var(--pad-x) 52px; display: flex; flex-direction: column; }
 .produto { font-size: 32px; line-height: 1.2; color: var(--color-muted); padding-bottom: 24px; border-bottom: 1px solid var(--color-rule); }
-h1 { margin: 28px 0 0; font-family: var(--font-display); font-weight: 200; font-size: 166px; line-height: 1; letter-spacing: var(--tracking-display); text-transform: uppercase; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+h1 { margin: 28px 0 0; font-family: var(--font-display); font-weight: 200; font-size: 128px; line-height: 1; letter-spacing: var(--tracking-display); text-transform: uppercase; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
 .frase { margin: 20px 0 0; font-size: 40px; line-height: 1.2; color: var(--color-ink); }
-.barras { margin: auto 0 0; padding: 36px 0 0; list-style: none; display: grid; gap: 24px; }
+.barras { margin: auto 0 0; padding: 24px 0 0; list-style: none; display: grid; gap: 18px; }
 .barras li { display: grid; grid-template-columns: 250px 1fr 84px; align-items: center; column-gap: 24px; }
 .barras .nome { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 44px; line-height: 1; text-transform: uppercase; letter-spacing: 0.01em; }
 .trilho { height: 10px; background: var(--color-paper-3); align-self: center; position: relative; }
@@ -78,7 +78,9 @@ h1 { margin: 28px 0 0; font-family: var(--font-display); font-weight: 200; font-
 .barras p { grid-column: 1 / -1; margin: 4px 0 0; font-size: 27px; line-height: 1.2; color: var(--color-muted); }
 .top .trilho i { background: var(--color-accent); }
 .top .nota { color: var(--color-accent); }
-.filmes { margin: 32px 0 0; padding: 24px 0 0; border-top: 1px solid var(--color-rule); list-style: none; display: grid; grid-template-columns: auto auto auto; justify-content: space-between; font-size: 32px; line-height: 1.15; color: var(--color-ink); }
+.filmes { margin: 28px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-rule); }
+.filmes p { margin: 0 0 10px; font-size: 28px; color: var(--color-muted, #a79d8c); }
+.filmes ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 34px; font-size: 31px; line-height: 1.2; color: var(--color-ink); }
 .rodape { margin: 24px 0 0; font-size: 32px; line-height: 1.2; color: var(--color-ink); }
 .rodape b { font-weight: 400; color: var(--color-accent); }
 </style>
@@ -86,7 +88,7 @@ h1 { margin: 28px 0 0; font-family: var(--font-display); font-weight: 200; font-
 <body>
 <div class="produto">Meu perfil audiovisual</div>
 <h1>O Auditor Cínico de Sistemas</h1>
-<p class="frase">Perdoa vilão, mas nunca roteiro com furo.</p>
+<p class="frase">Perdoo vilão, golpe e final triste. Mas roteiro com furo? Aí eu largo o filme no meio e não volto.</p>
 <ul class="barras">
   <li><p class="nome">Maratonista</p><span class="trilho"><i style="width:80%"></i></span><span class="nota">80</span><p>devora série até o fim, sem culpa.</p></li>
   <li class="top"><p class="nome">Crítico</p><span class="trilho"><i style="width:95%"></i></span><span class="nota">95</span><p>exige roteiro redondo e não perdoa furo.</p></li>
@@ -94,7 +96,7 @@ h1 { margin: 28px 0 0; font-family: var(--font-display); font-weight: 200; font-
   <li><p class="nome">Explorador</p><span class="trilho"><i style="width:70%"></i></span><span class="nota">70</span><p>caça o diferente, o estranho, o que ninguém indicou.</p></li>
   <li><p class="nome">Nostálgico</p><span class="trilho"><i style="width:75%"></i></span><span class="nota">75</span><p>volta ao que viu primeiro e marcou a juventude.</p></li>
 </ul>
-<ul class="filmes"><li>Better Call Saul</li><li>Chernobyl</li><li>Onze Homens e um Segredo</li></ul>
+<div class="filmes"><p>Minhas obras-primas</p><ul><li>Better Call Saul</li><li>Chernobyl</li><li>Onze Homens e um Segredo</li><li>Os Bons Companheiros</li><li>O Nevoeiro</li></ul></div>
 <p class="rodape"><b>Faça o seu:</b> pedrotcp.github.io/teste-personalidade-filmes</p>
 </body>
 </html>
