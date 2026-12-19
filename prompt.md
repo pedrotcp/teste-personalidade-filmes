@@ -37,39 +37,65 @@ Em cada um dos 30 filmes, coloque: **Título no Brasil (*Título Original*, ano)
    - **Texto pronto**, num bloco de código para eu copiar, neste formato exato (preencha o que está entre colchetes):
      `Meu perfil audiovisual é: [NOME DO ARQUÉTIPO] — [frase ácida de no máximo 12 palavras]. Faça o seu: https://pedrotcp.github.io/teste-personalidade-filmes/`
    - **Imagem padronizada**, vertical 1080x1350, que precisa funcionar sozinha quando for encaminhada no WhatsApp (o link de uma imagem não é clicável, então o link vai no texto acima e a imagem leva só o endereço curto). Só tipografia e barras, sem desenho. Os nomes das 5 barras são **sempre** estes, sem inventar outros, com nota de 0 a 100 para cada um (a nota é que conta a história, então use o nome mesmo quando ela for baixa): **Maratonista** (devora série até o fim, sem culpa), **Crítico** (exige roteiro redondo e não perdoa furo), **Sentimental** (se deixa pegar pela emoção), **Explorador** (procura o diferente, o estrangeiro, o estranho) e **Nostálgico** (volta ao que viu primeiro e ao que marcou a juventude).
-   - **Como gerar**: se você gera imagens, reproduza exatamente o layout do código abaixo (fundo escuro, texto creme, acento vermilion, título serifado enorme). Se não gera imagens, **entregue este HTML preenchido** (troque o arquétipo, a frase, a largura e o número de cada barra e os 3 títulos, mantendo todo o resto) para eu abrir no navegador e tirar um print:
+   - **Como gerar**: se você gera imagens, reproduza exatamente o layout do código abaixo (fundo preto quente, texto branco-osso, um único acento âmbar, título em maiúsculas condensadas enorme, barras finas). Se não gera imagens, **entregue este HTML preenchido** (troque o arquétipo, a frase, a largura e o número de cada barra, qual barra fica em âmbar (a maior nota) e os 3 títulos, mantendo todo o resto) para eu abrir no navegador e tirar um print:
 
 ```html
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Meu perfil audiovisual</title>
+<meta name="description" content="Cartão de perfil audiovisual: O Auditor Cínico de Sistemas.">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,400&family=Manrope:wght@500;700;800&display=swap');
-:root{--bg:#14110f;--ink:#f4ecdc;--mute:#a79d8c;--acc:#ff5b36;--track:#2c2722}
-*{box-sizing:border-box;margin:0}
-body{width:1080px;height:1350px;background:var(--bg);color:var(--ink);font-family:'Manrope',sans-serif;padding:96px 88px 80px;display:flex;flex-direction:column;overflow:hidden;position:relative}
-body:before{content:"";position:absolute;left:0;top:0;width:16px;height:100%;background:var(--acc)}
-.top{font-weight:800;font-size:30px;letter-spacing:.2em;color:var(--acc)}
-h1{text-wrap:balance;font-family:'Fraunces',serif;font-weight:700;font-size:126px;line-height:1;letter-spacing:-.012em;word-spacing:.08em;margin-top:64px;font-variation-settings:'opsz' 144}
-.q{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:48px;line-height:1.22;text-wrap:balance;color:var(--ink);opacity:.92;margin-top:48px;max-width:904px}
-.bars{margin-top:auto;border-top:2px solid #3a342d;padding-top:48px;display:grid;gap:30px}
-.r{display:grid;grid-template-columns:290px 1fr 70px;align-items:center;gap:0 20px;font-weight:700;font-size:31px}
-.t{height:20px;background:var(--track);border-radius:10px;overflow:hidden}.t i{display:block;height:100%;background:var(--ink);border-radius:10px}
-.r b{text-align:right;font-weight:800;color:var(--acc)}
-.films{margin-top:56px;padding-top:44px;border-top:2px solid #3a342d;font-size:31px;font-weight:500;line-height:1.4;color:var(--mute)}
-.films span{color:var(--ink);font-weight:700}
-.films u{color:var(--acc);text-decoration:none;font-weight:800}
-.foot{margin-top:40px;font-size:29px;font-weight:700;color:var(--mute)}.foot em{font-style:normal;color:var(--acc)}
-</style></head><body>
-<div class="top">MEU PERFIL AUDIOVISUAL</div>
+/* Hallmark · shape: kept (single sheet, 1080x1350) · genre: atmospheric · theme: Darkroom (deal manual, cinema theme) · redesign: full · copy: verbatim
+ * hero: poster (the archetype name at poster scale) · nav: none · footer: one line call · imagery: none, type and bars only · signature: the archetype name at 170px, the top trait lit by the safelight · darkroom: amber
+ * axes: dark/display-condensed/chromatic-amber · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, five rows with a phrase each is tight at 1350px; phrases at 27px and bars at 10px so it still reads in a WhatsApp preview */
+@import url("https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@400&display=swap");
+:root {
+  color-scheme: dark;
+  --color-paper: oklch(12.5% 0.008 55); --color-paper-3: oklch(24% 0.01 55);
+  --color-ink: oklch(94% 0.012 78); --color-muted: oklch(72% 0.012 65);
+  --color-rule: oklch(34% 0.01 55);
+  --color-accent: oklch(76% 0.15 58); --color-accent-ink: oklch(12.5% 0.008 55);
+  --font-display: "Sofia Sans Extra Condensed", ui-sans-serif, sans-serif; --font-body: "Barlow", ui-sans-serif, sans-serif;
+  --tracking-display: -0.005em;
+  --pad-x: 72px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; width: 1080px; height: 1350px; overflow: hidden; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-weight: 400; font-synthesis: none; -webkit-font-smoothing: antialiased; padding: 56px var(--pad-x) 52px; display: flex; flex-direction: column; }
+.produto { font-size: 32px; line-height: 1.2; color: var(--color-muted); padding-bottom: 24px; border-bottom: 1px solid var(--color-rule); }
+h1 { margin: 28px 0 0; font-family: var(--font-display); font-weight: 200; font-size: 166px; line-height: 1; letter-spacing: var(--tracking-display); text-transform: uppercase; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+.frase { margin: 20px 0 0; font-size: 40px; line-height: 1.2; color: var(--color-ink); }
+.barras { margin: auto 0 0; padding: 36px 0 0; list-style: none; display: grid; gap: 24px; }
+.barras li { display: grid; grid-template-columns: 250px 1fr 84px; align-items: center; column-gap: 24px; }
+.barras .nome { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 44px; line-height: 1; text-transform: uppercase; letter-spacing: 0.01em; }
+.trilho { height: 10px; background: var(--color-paper-3); align-self: center; position: relative; }
+.trilho i { position: absolute; inset: 0 auto 0 0; background: var(--color-ink); }
+.nota { font-family: var(--font-display); font-weight: 200; font-size: 56px; line-height: 1; font-variant-numeric: tabular-nums; min-width: 2ch; text-align: right; }
+.barras p.nome { grid-column: auto; margin: 0; font-size: 44px; color: var(--color-ink); }
+.barras p { grid-column: 1 / -1; margin: 4px 0 0; font-size: 27px; line-height: 1.2; color: var(--color-muted); }
+.top .trilho i { background: var(--color-accent); }
+.top .nota { color: var(--color-accent); }
+.filmes { margin: 32px 0 0; padding: 24px 0 0; border-top: 1px solid var(--color-rule); list-style: none; display: grid; grid-template-columns: auto auto auto; justify-content: space-between; font-size: 32px; line-height: 1.15; color: var(--color-ink); }
+.rodape { margin: 24px 0 0; font-size: 32px; line-height: 1.2; color: var(--color-ink); }
+.rodape b { font-weight: 400; color: var(--color-accent); }
+</style>
+</head>
+<body>
+<div class="produto">Meu perfil audiovisual</div>
 <h1>O Auditor Cínico de Sistemas</h1>
-<p class="q">Perdoa vilão, mas nunca roteiro com furo.</p>
-<div class="bars">
-<div class="r">Maratonista<div class="t"><i style="width:80%"></i></div><b>80</b></div>
-<div class="r">Crítico<div class="t"><i style="width:95%"></i></div><b>95</b></div>
-<div class="r">Sentimental<div class="t"><i style="width:35%"></i></div><b>35</b></div>
-<div class="r">Explorador<div class="t"><i style="width:70%"></i></div><b>70</b></div>
-<div class="r">Nostálgico<div class="t"><i style="width:75%"></i></div><b>75</b></div>
-</div>
-<div class="films"><span>Better Call Saul</span> <u>·</u> <span>Chernobyl</span> <u>·</u> <span>Onze Homens e um Segredo</span></div>
-<div class="foot"><em>Faça o seu:</em> pedrotcp.github.io/teste-personalidade-filmes</div>
-</body></html>
+<p class="frase">Perdoa vilão, mas nunca roteiro com furo.</p>
+<ul class="barras">
+  <li><p class="nome">Maratonista</p><span class="trilho"><i style="width:80%"></i></span><span class="nota">80</span><p>devora série até o fim, sem culpa.</p></li>
+  <li class="top"><p class="nome">Crítico</p><span class="trilho"><i style="width:95%"></i></span><span class="nota">95</span><p>exige roteiro redondo e não perdoa furo.</p></li>
+  <li><p class="nome">Sentimental</p><span class="trilho"><i style="width:35%"></i></span><span class="nota">35</span><p>deixa a emoção levar a melhor.</p></li>
+  <li><p class="nome">Explorador</p><span class="trilho"><i style="width:70%"></i></span><span class="nota">70</span><p>caça o diferente, o estranho, o que ninguém indicou.</p></li>
+  <li><p class="nome">Nostálgico</p><span class="trilho"><i style="width:75%"></i></span><span class="nota">75</span><p>volta ao que viu primeiro e marcou a juventude.</p></li>
+</ul>
+<ul class="filmes"><li>Better Call Saul</li><li>Chernobyl</li><li>Onze Homens e um Segredo</li></ul>
+<p class="rodape"><b>Faça o seu:</b> pedrotcp.github.io/teste-personalidade-filmes</p>
+</body>
+</html>
 ```
